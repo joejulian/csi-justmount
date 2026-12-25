@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/container-storage-interface/spec v1.14.0
 	github.com/google/uuid v1.6.0
-	github.com/kubernetes-csi/csi-test/v5 v5.6.0
+	github.com/kubernetes-csi/csi-test/v5 v5.7.0
 	github.com/onsi/ginkgo/v2 v2.40.2
 	github.com/onsi/gomega v1.47.2
 	github.com/spf13/pflag v1.1.0
